@@ -1,6 +1,6 @@
 # 《智能软件工程》2026 秋季学期期末材料提交指南
 
-每组指定一名同学，**Fork [课程仓库](https://github.com/SoftWiser-group/--2026fall)，在自己的 Fork 中整理材料，再向课程仓库的 `main` 分支发起一个 Pull Request（PR）**。在课程仓库的 [Pull requests 列表](https://github.com/SoftWiser-group/--2026fall/pulls) 中看到本组 PR 后，即完成提交，无需等待合并。
+每组指定一名同学，**Fork [课程仓库](https://github.com/SoftWiser-group/Intelligent-Software-Engineering-2026-Fall)，在自己的 Fork 中整理材料，再向课程仓库的 `main` 分支发起一个 Pull Request（PR）**。在课程仓库的 [Pull requests 列表](https://github.com/SoftWiser-group/Intelligent-Software-Engineering-2026-Fall/pulls) 中看到本组 PR 后，即完成提交，无需等待合并。
 
 > **本仓库公开可见。** 请勿上传学号、联系方式、API Key、`.env` 文件或未经授权公开的数据。请同时检查 PPT 和 Agent 对话记录。材料如不便公开，请在上传前联系助教。
 
@@ -102,10 +102,10 @@ submissions/
 
 ### 1. Fork 并创建分支
 
-打开[课程仓库](https://github.com/SoftWiser-group/--2026fall)，点击右上角 **Fork → Create fork**，保留默认仓库名。以下命令中的 `YOUR_USERNAME` 换成提交人的 GitHub 用户名，将 `Coding Agent 工作流评测-张三` 换成本组目录名。
+打开[课程仓库](https://github.com/SoftWiser-group/Intelligent-Software-Engineering-2026-Fall)，点击右上角 **Fork → Create fork**，保留默认仓库名。以下命令中的 `YOUR_USERNAME` 换成提交人的 GitHub 用户名，将 `Coding Agent 工作流评测-张三` 换成本组目录名。
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/--2026fall.git course-2026fall
+git clone https://github.com/YOUR_USERNAME/Intelligent-Software-Engineering-2026-Fall.git course-2026fall
 cd course-2026fall
 git switch -c submit
 ```
@@ -134,8 +134,8 @@ git push -u origin submit
 
 | 选项 | 应选内容 |
 | --- | --- |
-| 目标仓库和分支（base） | `SoftWiser-group/--2026fall` 的 `main` |
-| 来源仓库和分支（head） | `YOUR_USERNAME/--2026fall` 的 `submit` |
+| 目标仓库和分支（base） | `SoftWiser-group/Intelligent-Software-Engineering-2026-Fall` 的 `main` |
+| 来源仓库和分支（head） | `YOUR_USERNAME/Intelligent-Software-Engineering-2026-Fall` 的 `submit` |
 | PR 标题 | `汇报题目-组长姓名`，例如 `Coding Agent 工作流评测-张三` |
 
 检查变更列表中只有 `submissions/Coding Agent 工作流评测-张三/` 下的文件，点击 **Create pull request**，保存生成的 PR 链接。**只推送到自己的 Fork，助教还收不到本组的 PR。**
